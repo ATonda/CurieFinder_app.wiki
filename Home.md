@@ -37,7 +37,7 @@
 
 | 🇬🇧 English | 🇨🇿 Čeština |
 |:---:|:---:|
-| [[📖 User Manual](https://claude.ai/chat/Manual-EN)](Manual-EN) | [[📖 Uživatelský manuál](https://claude.ai/chat/Manual-CS)](Manual-CS) |
+| [[📖 User Manual](https://github.com/ATonda/CurieFinder_app/wiki/Manual-EN)](https://github.com/ATonda/CurieFinder_app/wiki/Manual-EN) | [[📖 Uživatelský manuál](https://github.com/ATonda/CurieFinder_app/wiki/Manual-CS)](https://github.com/ATonda/CurieFinder_app/wiki/Manual-CS) |
 
 </div>
 
