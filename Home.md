@@ -1,15 +1,22 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>⚛️ CurieFinder</h1>
-&lt;div align="center"&gt;
-<p><strong>Android application for ionizing radiation detection, mapping and prospecting</strong>
-<strong>Android aplikace pro detekci, mapování a prospekci ionizujícího záření</strong></p>
+<p>Android application for ionizing radiation detection, mapping and prospecting.
+Android aplikace pro detekci, mapování a prospekci ionizujícího záření.</p>
 <hr>
-<h3>🌐 Choose language / Zvolte jazyk</h3>
+<h2>🌐 Choose language / Zvolte jazyk</h2>
+<p>🇬🇧 <a href="https://github.com/ATonda/CurieFinder_app/wiki/Manual-EN">User Manual — English</a></p>
+<p>🇨🇿 <a href="https://github.com/ATonda/CurieFinder_app/wiki/Manual-CS">Uživatelský manuál — Čeština</a></p>
+<hr>
+<h2>Supported devices / Podporovaná zařízení</h2>
 
-🇬🇧 English | 🇨🇿 Čeština
--- | --
-📖 User Manual | 📖 Uživatelský manuál
+Device | Protocol | CPS | µSv/h | BG
+-- | -- | -- | -- | --
+CurieFinder HW | BT Classic SPP | ✓ | — | ✓
+CurieBT module | BT Classic SPP | ✓ | optional | —
+Raysid | BLE | ✓ | ✓ | —
+RadiaCode RC-10x | BLE | ✓ | ✓ | —
+RadPro ≥ 3.1.1 (FNIRSI GC-01) | USB CDC | ✓ | ✓ | —
 
 
 <hr>
@@ -20,26 +27,20 @@
 <li>📂 <a href="https://github.com/ATonda/CurieFinder_app">Source code</a></li>
 </ul>
 <hr>
-&lt;div align="center"&gt;
-&lt;sub&gt;© ATonda — Free to use with attribution&lt;/sub&gt;
-&lt;/div&gt;</body></html><!--EndFragment-->
+<p>© ATonda — Free to use with attribution</p></body></html><!--EndFragment-->
 </body>
 </html># ⚛️ CurieFinder
 
-<div align="center">
-
-**Android application for ionizing radiation detection, mapping and prospecting**
-**Android aplikace pro detekci, mapování a prospekci ionizujícího záření**
+Android application for ionizing radiation detection, mapping and prospecting.
+Android aplikace pro detekci, mapování a prospekci ionizujícího záření.
 
 ---
 
-### 🌐 Choose language / Zvolte jazyk
+## 🌐 Choose language / Zvolte jazyk
 
-| 🇬🇧 English | 🇨🇿 Čeština |
-|:---:|:---:|
-| [[📖 User Manual](https://github.com/ATonda/CurieFinder_app/wiki/Manual-EN)](https://github.com/ATonda/CurieFinder_app/wiki/Manual-EN) | [[📖 Uživatelský manuál](https://github.com/ATonda/CurieFinder_app/wiki/Manual-CS)](https://github.com/ATonda/CurieFinder_app/wiki/Manual-CS) |
+🇬🇧 [[User Manual — English](https://github.com/ATonda/CurieFinder_app/wiki/Manual-EN)](https://github.com/ATonda/CurieFinder_app/wiki/Manual-EN)
 
-</div>
+🇨🇿 [[Uživatelský manuál — Čeština](https://github.com/ATonda/CurieFinder_app/wiki/Manual-CS)](https://github.com/ATonda/CurieFinder_app/wiki/Manual-CS)
 
 ---
 
@@ -63,6 +64,4 @@
 
 ---
 
-<div align="center">
-<sub>© ATonda — Free to use with attribution</sub>
-</div>
+© ATonda — Free to use with attribution
