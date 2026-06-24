@@ -12,49 +12,47 @@
 <li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#3-connecting-devices">Connecting Devices</a></li>
 <li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#4-main-screen">Main Screen</a></li>
 <li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#5-map--gps">Map &amp; GPS</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#6-tracks--files">Tracks &amp; Files</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#7-points-of-interest-poi">Points of Interest (POI)</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#8-heatmap">Heatmap</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#9-curiefinder-hw-device">CurieFinder HW Device</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#10-curieb%D1%82-module--external-bt-adapter">CurieBT Module — External BT Adapter</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#11-third-party-compatible-devices">Third-Party Compatible Devices</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#12-troubleshooting">Troubleshooting</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#13-technical-specifications">Technical Specifications</a></li>
+<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#6-track-panel">TRACK Panel</a></li>
+<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#7-body-tab">BODY Tab</a></li>
+<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#8-points-of-interest-poi">Points of Interest (POI)</a></li>
+<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#9-heatmap">Heatmap</a></li>
+<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#10-curiefinder-hw-device">CurieFinder HW Device</a></li>
+<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#11-curieb%D1%82-module--external-bt-adapter">CurieBT Module — External BT Adapter</a></li>
+<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#12-third-party-compatible-devices">Third-Party Compatible Devices</a></li>
+<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#13-troubleshooting">Troubleshooting</a></li>
+<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#14-technical-specifications">Technical Specifications</a></li>
 </ol>
 <hr>
 <h2>Introduction</h2>
-<p>CurieFinder is <strong>not a replacement for manufacturer apps</strong>. It is a field tool designed for <strong>localization of radiation sources</strong>, mapping areas with elevated activity, prospecting and tracing ore veins. Optimized for small-area work — meters to hundreds of meters — not long-distance track logging.</p>
+<p>CurieFinder is <strong>not a replacement for manufacturer apps</strong>. It is a field tool designed for <strong>localization of radiation sources</strong>, mapping areas with elevated activity, prospecting and tracing ore veins. Optimized for small-area work — meters to hundreds of meters. Not designed for long-distance track logging.</p>
 <hr>
 <h2>1. CurieFinder Ecosystem</h2>
-<p>CurieFinder is an open ecosystem for ionizing radiation measurement. It consists of an Android application, proprietary hardware devices and support for compatible third-party instruments.</p>
 <h3>1.1 CurieFinder Application</h3>
-<p>The Android app is the central element of the ecosystem.</p>
 <ul>
-<li>Real-time CPS (counts per second) and µSv/h display</li>
-<li>Continuous graph and moving average</li>
-<li>GPS track logging with radiation values → CSV export</li>
+<li>Real-time CPS and µSv/h display</li>
+<li>Continuous graph and Exponential Moving Average (EMA)</li>
+<li>GPS track logging → CSV export</li>
 <li>Heatmap on OpenStreetMap overlay</li>
 <li>Points of Interest (POI) with icons and descriptions</li>
 <li>Import/export (CSV, PNG)</li>
-<li>Sound signalization — click or tone mode</li>
+<li>Sound signalization — click or tone</li>
 <li>6 languages: CS, SK, IT, EN, PL, HU</li>
 </ul>
 <h3>1.2 CurieFinder HW Device</h3>
-<p>Portable dosimeter based on a scintillation detector — photomultiplier tube (PMT) with crystalline scintillator.</p>
-<p><strong>Key features:</strong></p>
+<p>Portable dosimeter with photomultiplier tube (PMT) and crystalline scintillator.</p>
+<p><strong>Features:</strong></p>
 <ul>
 <li>Custom PMT connection</li>
-<li>Adjustable high voltage (HV) up to ~1,200 V for PMT supply</li>
-<li>Adjustable click volume</li>
-<li>Smooth click frequency divider</li>
+<li>Adjustable HV up to ~1,200 V</li>
+<li>Adjustable click volume and frequency divider</li>
 <li>Switchable sound mode: click / continuous tone</li>
-<li>On startup: automatic 10 s background measurement, sends <code>BG=</code> via Bluetooth</li>
-<li>Background (BG) is continuously recalculated during operation</li>
+<li>On startup: 10 s automatic background measurement → sends <code>BG=</code> via Bluetooth</li>
+<li>BG continuously recalculated during operation</li>
 <li>Sends CPS only, 4× per second — µSv/h not supported</li>
 <li>Communicates via Bluetooth Classic SPP</li>
 </ul>
 <h3>1.3 CurieBT — External BT Module</h3>
-<p>Firmware for ESP32 WROOM-32 that adds Bluetooth connectivity to any existing Geiger-Mueller instrument. Reads pulses from comparator output, calculates CPS and µSv/h, streams data via SPP at 4× per second. See <a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#10-curieb%D1%82-module--external-bt-adapter">chapter 10</a>.</p>
+<p>Firmware for ESP32 WROOM-32 adding Bluetooth to any existing Geiger-Mueller instrument. Sends data 4× per second. See <a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#11-curieb%D1%82-module--external-bt-adapter">chapter 11</a>.</p>
 <h3>1.4 Compatible Third-Party Devices</h3>
 
 Device | Protocol | CPS | µSv/h | BG | Note
@@ -63,7 +61,7 @@ CurieFinder HW | BT Classic SPP | ✓ | — | ✓ | CPS only
 CurieBT module | BT Classic SPP | ✓ | ✓ | — | External adapter
 Raysid | BLE | ✓ | ✓ | — | Auto-detect
 RadiaCode RC-10x | BLE | ✓ | ✓ | — | Auto-detect
-RadPro (FNIRSI GC-01) | USB CDC | ✓ | ✓ | — | Requires RadPro FW 3.1.1+
+RadPro (FNIRSI GC-01) | USB CDC | ✓ | ✓ | — | RadPro FW 3.1.1+
 
 
 <h3>BT Communication Format</h3>
@@ -89,58 +87,54 @@ CPS=5.00 BG=240.00              — CurieFinder HW
 3. [[Connecting Devices](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#3-connecting-devices)](#3-connecting-devices)
 4. [[Main Screen](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#4-main-screen)](#4-main-screen)
 5. [[Map & GPS](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#5-map--gps)](#5-map--gps)
-6. [[Tracks & Files](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#6-tracks--files)](#6-tracks--files)
-7. [[Points of Interest (POI)](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#7-points-of-interest-poi)](#7-points-of-interest-poi)
-8. [[Heatmap](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#8-heatmap)](#8-heatmap)
-9. [[CurieFinder HW Device](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#9-curiefinder-hw-device)](#9-curiefinder-hw-device)
-10. [[CurieBT Module — External BT Adapter](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#10-curieb%D1%82-module--external-bt-adapter)](#10-curiebт-module--external-bt-adapter)
-11. [[Third-Party Compatible Devices](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#11-third-party-compatible-devices)](#11-third-party-compatible-devices)
-12. [[Troubleshooting](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#12-troubleshooting)](#12-troubleshooting)
-13. [[Technical Specifications](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#13-technical-specifications)](#13-technical-specifications)
+6. [[TRACK Panel](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#6-track-panel)](#6-track-panel)
+7. [[BODY Tab](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#7-body-tab)](#7-body-tab)
+8. [[Points of Interest (POI)](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#8-points-of-interest-poi)](#8-points-of-interest-poi)
+9. [[Heatmap](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#9-heatmap)](#9-heatmap)
+10. [[CurieFinder HW Device](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#10-curiefinder-hw-device)](#10-curiefinder-hw-device)
+11. [[CurieBT Module — External BT Adapter](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#11-curieb%D1%82-module--external-bt-adapter)](#11-curiebт-module--external-bt-adapter)
+12. [[Third-Party Compatible Devices](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#12-third-party-compatible-devices)](#12-third-party-compatible-devices)
+13. [[Troubleshooting](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#13-troubleshooting)](#13-troubleshooting)
+14. [[Technical Specifications](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#14-technical-specifications)](#14-technical-specifications)
 
 ---
 
 ## Introduction
 
-CurieFinder is **not a replacement for manufacturer apps**. It is a field tool designed for **localization of radiation sources**, mapping areas with elevated activity, prospecting and tracing ore veins. Optimized for small-area work — meters to hundreds of meters — not long-distance track logging.
+CurieFinder is **not a replacement for manufacturer apps**. It is a field tool designed for **localization of radiation sources**, mapping areas with elevated activity, prospecting and tracing ore veins. Optimized for small-area work — meters to hundreds of meters. Not designed for long-distance track logging.
 
 ---
 
 ## 1. CurieFinder Ecosystem
 
-CurieFinder is an open ecosystem for ionizing radiation measurement. It consists of an Android application, proprietary hardware devices and support for compatible third-party instruments.
-
 ### 1.1 CurieFinder Application
 
-The Android app is the central element of the ecosystem.
-
-- Real-time CPS (counts per second) and µSv/h display
-- Continuous graph and moving average
-- GPS track logging with radiation values → CSV export
+- Real-time CPS and µSv/h display
+- Continuous graph and Exponential Moving Average (EMA)
+- GPS track logging → CSV export
 - Heatmap on OpenStreetMap overlay
 - Points of Interest (POI) with icons and descriptions
 - Import/export (CSV, PNG)
-- Sound signalization — click or tone mode
+- Sound signalization — click or tone
 - 6 languages: CS, SK, IT, EN, PL, HU
 
 ### 1.2 CurieFinder HW Device
 
-Portable dosimeter based on a scintillation detector — photomultiplier tube (PMT) with crystalline scintillator.
+Portable dosimeter with photomultiplier tube (PMT) and crystalline scintillator.
 
-**Key features:**
+**Features:**
 - Custom PMT connection
-- Adjustable high voltage (HV) up to ~1,200 V for PMT supply
-- Adjustable click volume
-- Smooth click frequency divider
+- Adjustable HV up to ~1,200 V
+- Adjustable click volume and frequency divider
 - Switchable sound mode: click / continuous tone
-- On startup: automatic 10 s background measurement, sends `BG=` via Bluetooth
-- Background (BG) is continuously recalculated during operation
+- On startup: 10 s automatic background measurement → sends `BG=` via Bluetooth
+- BG continuously recalculated during operation
 - Sends CPS only, 4× per second — µSv/h not supported
 - Communicates via Bluetooth Classic SPP
 
 ### 1.3 CurieBT — External BT Module
 
-Firmware for ESP32 WROOM-32 that adds Bluetooth connectivity to any existing Geiger-Mueller instrument. Reads pulses from comparator output, calculates CPS and µSv/h, streams data via SPP at 4× per second. See [[chapter 10](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#10-curieb%D1%82-module--external-bt-adapter)](#10-curiebт-module--external-bt-adapter).
+Firmware for ESP32 WROOM-32 adding Bluetooth to any existing Geiger-Mueller instrument. Sends data 4× per second. See [[chapter 11](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#11-curieb%D1%82-module--external-bt-adapter)](#11-curiebт-module--external-bt-adapter).
 
 ### 1.4 Compatible Third-Party Devices
 
@@ -150,10 +144,10 @@ Firmware for ESP32 WROOM-32 that adds Bluetooth connectivity to any existing Gei
 | CurieBT module | BT Classic SPP | ✓ | ✓ | — | External adapter |
 | Raysid | BLE | ✓ | ✓ | — | Auto-detect |
 | RadiaCode RC-10x | BLE | ✓ | ✓ | — | Auto-detect |
-| RadPro (FNIRSI GC-01) | USB CDC | ✓ | ✓ | — | Requires RadPro FW 3.1.1+ |
+| RadPro (FNIRSI GC-01) | USB CDC | ✓ | ✓ | — | RadPro FW 3.1.1+ |
 
-> **µSv/h** is shown only if the device sends `RATE=` in its data packet.
-> **BG** is shown only if the device sends `BG=`.
+> **µSv/h** shown only if device sends `RATE=` in data packet.
+> **BG** shown only if device sends `BG=`. Currently only CurieFinder HW.
 
 ---
 
@@ -161,7 +155,7 @@ Firmware for ESP32 WROOM-32 that adds Bluetooth connectivity to any existing Gei
 
 ### 2.1 Installation
 
-Install CurieFinder by sideloading the APK file. Minimum Android version: **8.0 (API 26)**.
+Install APK directly on your phone. Minimum Android: **8.0 (API 26)**.
 
 > ⚠️ Allow installation from unknown sources: **Settings → Security → Unknown sources**
 
@@ -170,30 +164,32 @@ Install CurieFinder by sideloading the APK file. Minimum Android version: **8.0 
 | Permission | Purpose |
 |---|---|
 | Precise location | GPS track logging, map position |
-| Background location | Uninterrupted GPS recording with screen locked |
+| Background location | Uninterrupted GPS with screen locked |
 | Bluetooth | Connect to CurieFinder HW, CurieBT, Raysid, RadiaCode |
 | Bluetooth scan | BLE device search in wizard (Android 12+) |
-| USB | Connect RadPro via USB CDC cable |
-| Notifications | Active recording status notification (Android 13+) |
+| USB | RadPro connection via USB CDC |
+| Notifications | Active recording notification (Android 13+) |
 
-### 2.3 First Launch — Connection Wizard
+### 2.3 Connection Wizard
 
-On first launch the connection wizard opens automatically.
+Opens automatically on first launch. Can be opened anytime by tapping the status block (top right).
 
-1. Power on your CurieFinder HW or CurieBT module.
-2. The wizard shows a list of paired BT devices. Devices starting with "CurieFinder" or "CurieBT" are highlighted.
-3. Tap the device name — the app connects automatically.
-4. After successful connection the wizard closes and data starts appearing.
+The wizard shows:
+- **Our devices** — recently used CurieFinder/CurieBT devices
+- **Other paired devices** — other BT devices paired in Android
+- **SEARCH NEW DEVICE** button — starts 10s BLE scan for Raysid and RadiaCode
 
-### 2.4 Pairing Devices in Android
+After successful connection a green bar with the device name appears at the top of the wizard. The device name is also shown in the status bar next to the BT / USB icon.
 
-BT devices must be paired in Android system Bluetooth settings before using the wizard. The app does not pair devices itself.
+### 2.4 Pairing BT Devices in Android
 
-1. Open **Settings → Bluetooth** on your phone.
+BT devices must be paired in Android system Bluetooth settings before using the wizard.
+
+1. Open **Settings → Bluetooth**.
 2. Power on CurieFinder HW or CurieBT module.
-3. Find the device name starting with "CurieFinder" or "CurieBT".
+3. Find name starting with "CurieFinder" or "CurieBT".
 4. Tap and confirm pairing. No PIN required.
-5. Return to CurieFinder app — device appears in the wizard.
+5. Return to app — device appears in wizard.
 
 > ⚠️ Always pair via Android system Bluetooth settings.
 
@@ -201,41 +197,39 @@ BT devices must be paired in Android system Bluetooth settings before using the 
 
 ## 3. Connecting Devices
 
-### 3.1 CurieFinder HW / CurieBT — Bluetooth Classic SPP
+### 3.1 CurieFinder HW / CurieBT — BT Classic SPP
 
-Both devices use Bluetooth Classic SPP (Serial Port Profile), providing continuous data stream without BLE connection interval delays.
+Continuous data stream without BLE connection interval delays.
 
-> ⚠️ BT Classic SPP is supported only by the original ESP32 chip (WROOM-32, WROVER). ESP32-S3, C3 and S2 do not support it — see [[chapter 10](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#10-curieb%D1%82-module--external-bt-adapter)](#10-curiebт-module--external-bt-adapter).
+> ⚠️ BT Classic SPP supported only on ESP32 WROOM-32/WROVER. ESP32-S3, C3, S2 not supported.
 
-### 3.2 BLE Devices — Automatic Discovery
+### 3.2 BLE Devices — Raysid and RadiaCode
 
-Raysid and RadiaCode RC-10x use BLE. The app recognizes them automatically by name during BLE scan.
+Automatically recognized during BLE scan in the wizard.
 
-1. Open the connection wizard by tapping the status bar.
-2. Tap **SEARCH NEW DEVICE** — a 10-second BLE scan starts.
-3. Found devices appear with signal strength in dBm.
-4. Tap the device name — app connects and identifies the device type.
+1. Tap status block → wizard opens.
+2. Tap **SEARCH NEW DEVICE** — 10s BLE scan.
+3. Select device from list.
 
 ### 3.3 RadPro — USB CDC Only
 
-RadPro devices connect exclusively via **USB-C/USB-C cable**. BLE is not supported.
+Requires RadPro FW 3.1.1+. Connects via **USB-C/USB-C cable only**.
 
-> 🔴 **Critical — correct connection order:** Power on RadPro first, then connect USB-C. Connecting USB before powering on prevents RadPro from booting correctly.
+> 🔴 **Critical order:** Power on RadPro first, then connect USB. Connecting USB before power-on prevents RadPro from booting correctly.
 
-1. Power on the RadPro device.
-2. Then connect the USB-C/USB-C cable between the device and the phone.
-3. Android will ask for USB permission — confirm.
-4. The app connects automatically.
+1. Power on RadPro device.
+2. Connect USB-C/USB-C cable.
+3. Confirm USB access request in Android.
 
-> ⚠️ If the device is unresponsive after wrong USB connection, reset it with a pin in the reset hole next to the USB connector.
+> ⚠️ If device is unresponsive, reset with a pin in the hole next to USB connector.
 
 ### 3.4 Offline Mode
 
-The app can be used without a connected device — for browsing tracks, heatmap work or POI management. Tap **OFFLINE** in the wizard.
+Tap **OFFLINE** in wizard — app works without connected device (track browsing, heatmap, POI).
 
 ### 3.5 Auto Reconnect
 
-On Bluetooth connection loss the app automatically attempts reconnection every 10 seconds.
+On BT connection loss the app retries every 10 seconds automatically.
 
 ---
 
@@ -243,19 +237,19 @@ On Bluetooth connection loss the app automatically attempts reconnection every 1
 
 ### 4.1 CPS and µSv/h Display
 
-Tap the main display to switch between CPS and µSv/h — switching is available only if the device sends `RATE=`.
+Tap the main display to switch between CPS and µSv/h — available only if device sends `RATE=`.
 
 | Element | Description |
 |---|---|
 | CPS | Counts per second — raw detector value |
-| µSv/h | Dose rate — from `RATE=` sent by device |
-| AVG | Exponential Moving Average (EMA) — smooths random fluctuations |
+| µSv/h | Dose rate from `RATE=` — not all devices send this |
+| AVG | Exponential Moving Average (EMA) |
 | BACKGROUND (BG) | Natural background — only if device sends `BG=` |
-| CPS/BG | Ratio of current value to background — only with `BG=` |
-| VBAT | Device battery voltage in Volts |
-| RSSI | Bluetooth signal strength in dBm |
+| CPS/BG | Ratio to background — only with `BG=` |
+| VBAT | Device battery voltage — only if device sends `VBAT=` |
+| RSSI | BT signal strength in dBm |
 
-**Update frequency depends on connected device:**
+**Update frequency:**
 
 | Device | Frequency |
 |---|---|
@@ -269,27 +263,23 @@ Tap the main display to switch between CPS and µSv/h — switching is available
 
 Radioactive decay is a random process — pulses do not arrive uniformly. The instantaneous CPS value naturally fluctuates even at constant source activity. The app suppresses this scatter using an Exponential Moving Average (EMA), which weights recent measurements more heavily. The result is a stable readout that responds smoothly to actual changes in radiation — without unnecessary noise.
 
-Background (BG) is shown only if the connected device sends `BG=` in its data packet. CurieFinder HW measures it automatically for the first 10 seconds after power-on and continuously recalculates it. Other devices (CurieBT, Raysid, RadiaCode, RadPro) do not send `BG=` — the background field remains empty.
+Background (BG) is shown only if the connected device sends `BG=`. CurieFinder HW measures it automatically for the first 10 seconds after power-on and continuously recalculates it. Other devices do not send `BG=` — the field remains empty.
 
 ### 4.3 CPS/BG Ratio
 
-Value of 1.0 corresponds to natural background. Values above 1 indicate elevated radiation. Available only if device sends `BG=`.
+1.0 = natural background. Above 1 = elevated radiation. Available only with `BG=`.
 
-### 4.4 Battery Voltage (VBAT) and Signal Strength (RSSI)
-
-VBAT shows device battery voltage — available only if device sends `VBAT=`. RSSI: less negative = stronger signal (−50 dBm = excellent, −85 dBm = marginal).
-
-### 4.5 Sound Signalization
+### 4.4 Sound Signalization
 
 | Mode | Behavior |
 |---|---|
 | SOUND (off) | Silent |
-| CLICK | Individual click per impulse. Volume varies with CPS/BG ratio. |
+| CLICK | Click per impulse. Volume varies with CPS/BG ratio. |
 | TONE | Continuous tone — pitch and volume vary with CPS. |
 
-### 4.6 Reset Average and Graph
+### 4.5 Reset Average and Graph
 
-- **⟳ RESET** — resets the running average
+- **⟳ RESET** — resets running average
 - **⟳ RESET GRAPH** — clears graph history
 
 Saved CSV data and GPS log are not affected.
@@ -298,68 +288,83 @@ Saved CSV data and GPS log are not affected.
 
 ## 5. Map & GPS
 
-### 5.1 Map Layers
+### 5.1 Map Toolbar
 
-Multiple map layers available via OpenStreetMap and other tile servers. Switch in the **🎨 APPEARANCE** panel on the map toolbar.
+Toolbar at the bottom edge of the map:
 
-### 5.2 Follow Mode
+| Button | Function |
+|---|---|
+| LOG | Start / stop GPS recording |
+| 📊 GRAPH | Show / hide graph overlay on map |
+| 🎨 APPEARANCE | Map layers and track color scale settings |
+| 📂 TRACK | Open track management panel |
+| 🌡️ HEAT | Open heatmap panel |
 
-The map automatically follows the phone's GPS position. Manual map panning temporarily pauses follow mode, which resumes on the next GPS update.
+### 5.2 Map Layers
 
-### 5.3 Compass and Map Orientation
+Available in **🎨 APPEARANCE** panel. Supports OpenStreetMap and other tile servers.
 
-Compass rose shows N/S/E/W. Tap the compass to toggle between north-up and heading-up orientation.
+### 5.3 Follow Mode
 
-### 5.4 Starting and Stopping GPS Recording
+Map automatically follows phone's GPS position. Manual pan temporarily pauses follow mode — resumes automatically.
 
-1. Tap the **LOG** button — optionally enter a log note.
-2. The app records track points with GPS coordinates, CPS value and timestamp.
+### 5.4 Compass and Orientation
+
+Compass rose shows N/S/E/W. Tap to toggle between north-up and heading-up.
+
+### 5.5 GPS Recording
+
+1. Tap **LOG** — optionally enter a log note.
+2. App records points with GPS coordinates, CPS and timestamp.
 3. To stop: tap LOG again and confirm.
-4. CSV file is saved automatically to phone storage.
+4. CSV saved automatically.
 
-> ℹ️ GPS recording continues with the screen locked if background location permission is granted.
-
-### 5.5 Log Note
-
-A text note (location name, date etc.) can be entered at log start. Saved in the CSV file header.
+> ℹ️ Recording continues with screen locked — requires background location permission.
 
 ### 5.6 Interrupted Log Recovery
 
-If the app crashes during recording, on next launch it detects the unfinished log. The CSV file remains intact on disk.
+If app crashes during recording, on next launch it detects the unfinished log. CSV file remains intact.
 
 ---
 
-## 6. Tracks & Files
+## 6. TRACK Panel
 
-### 6.1 Track Panel
+Open with **📂 TRACK** button on the map toolbar.
 
-Open with the **📂 TRACK** button on the map toolbar. Shows all saved CSV files with date, note and size.
+### 6.1 File List
 
-### 6.2 Displaying Tracks on Map
+Each row contains:
+- **Green checkbox** — show / hide track on map
+- **Name and date**, optional note
+- **Yellow checkbox** — select for actions (delete, share...)
 
-- 👁 **ALL** — show all tracks
-- 👁 **SELECTION** — show only checked files
-- 👁 **HIDE** — hide all tracks
+Tap a row to jump to that track on the map. Long press to edit the note.
 
-### 6.3 Display Style
+### 6.2 Sorting
 
-Tracks can be shown as a colored line or individual points. Color corresponds to radiation intensity — green → yellow → red.
+- **📅** — sort by date (newest first)
+- **AZ** — sort alphabetically
+- **✏️** — sort by note
 
-### 6.4 Deleting Tracks
+### 6.3 Showing and Hiding Tracks
 
-Select files by checkbox and tap Delete. Deletion is permanent.
+**👁 ALL** button cycles three modes:
+- **ALL** — show all tracks at once
+- **SELECTION** — show only tracks checked in the list
+- **HIDE** — hide all tracks from map
 
-### 6.5 Sharing and CSV Export
+Individual tracks can be shown or hidden with the green checkbox on each row.
 
-Selected files can be shared via Android share (email, Google Drive, Bluetooth...) in CurieFinder CSV v1 format.
+### 6.4 Actions on Selected Files
 
-### 6.6 CSV Import
+Select files with yellow checkbox, then use:
+- **🗑 DELETE** — delete selected files (permanent, requires confirmation)
+- **📤 SHARE** — share via Android (email, Google Drive, Bluetooth...)
+- **💾 RAM** — save current session from memory (no GPS coordinates)
+- **📥 IMPORT** — import CSV file from phone storage
 
-Import CSV files via the **📂 IMPORT** button. The app automatically recognizes file type from the header.
+### 6.5 CSV Format
 
-### 6.7 Custom CSV — File Structure
-
-**Track — CurieFinder CSV v1 format:**
 ```
 # CurieFinder CSV v1
 # title=Track name
@@ -369,94 +374,134 @@ timestamp,lat,lon,cps,poi,label,icon,rate
 2026-05-28 10:50:15,50.0872,14.4213,5.20,,,,2.89
 ```
 
-**POI and custom layers:**
+### 6.6 Custom CSV — Mine Workings and Layers
+
+Any CSV with `lat,lon,label` header can be imported as a custom layer:
+
 ```
 # CurieFinder
 lat,lon,label,icon,desc
 50.0872,14.4213,Shaft Antonín,mine,Depth 45m
 ```
 
-**Mine workings:** import any CSV with columns `lat`, `lon`, `label` — the app automatically assigns the appropriate icon.
-
-> ℹ️ Files named `CF_heat_` are automatically recognized as heatmap files.
+> ℹ️ Files named `CF_heat_` are automatically recognized as heatmaps and appear in the HEATMAPS section of the BODY tab.
 
 ---
 
-## 7. Points of Interest (POI)
+## 7. BODY Tab
 
-### 7.1 Adding a Point
+The **📍 BODY** tab (bottom tab bar) contains two sections:
 
-1. Long-press a location on the map (~1 second).
-2. Enter the point name.
-3. Optionally enter a description.
-4. Select an icon from the list.
-5. Confirm — the point appears on the map immediately.
+### 7.1 HEATMAPS Section
 
-### 7.2 Moving a Point
+Manages saved heatmaps. Each heatmap has:
+- **Green checkbox** — show / hide on map
+- **Name** — editable via long press
+- **Yellow checkbox** — select for actions
 
-Open the point detail (tap the point) and choose **Move**:
-- Current GPS position of the phone
-- Current map center
+**VŠE / VÝBĚR / SKRÝT** button (cyclic) — toggles visibility of all heatmaps.
 
-### 7.3 Deleting a Point
+Action buttons: **DAT** (sort by date), **AZ** (alphabetical), **DELETE**, **SHARE**, **IMPORT**
 
-In the point detail tap Delete. Deletion is permanent.
+Short tap on heatmap → jumps to it on map.
+Long press → rename.
 
-### 7.4 Showing and Hiding POI
+### 7.2 BODY (POI) Section
 
-Toggle all points at once via the switch in the track panel.
+Manages points of interest. See [[chapter 8](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#8-points-of-interest-poi)](#8-points-of-interest-poi).
 
 ---
 
-## 8. Heatmap
+## 8. Points of Interest (POI)
 
-### 8.1 What Is a Heatmap
+### 8.1 Adding a Point
 
-A color visualization of radiation intensity distribution on a map overlay. Generated from GPS track points. Color gradient: green → yellow → orange → red.
+1. On the MAP tab tap the crosshair icon 🎯 (or via POI menu).
+2. Move the map so the center is at the desired location.
+3. Confirm ✅ or cancel ❌.
+4. Enter name, optional description, select icon.
 
-### 8.2 Parameters
+### 8.2 Moving a Point
+
+In point detail (tap point on map) choose **Move**:
+- To current GPS position of the phone
+- To current map center
+
+### 8.3 Showing and Hiding POI
+
+Via POI menu (🎯 → Show/hide points) or checkboxes in BODY tab.
+
+### 8.4 Deleting a Point
+
+In point detail tap Delete. Deletion is permanent.
+
+---
+
+## 9. Heatmap
+
+### 9.1 What Is a Heatmap
+
+Color visualization of radiation intensity distribution on a map overlay. Generated from GPS track points using IDW interpolation (Inverse Distance Weighting). Color gradient: green → yellow → orange → red.
+
+### 9.2 HEAT Panel
+
+Open with **🌡️ HEAT** button on the map toolbar. Contains generation parameters and control buttons.
+
+### 9.3 Generation Parameters
 
 | Parameter | Description | Default |
 |---|---|---|
-| Area radius (m) | How far each point influences its surroundings | 100 m |
+| Area radius (m) | Radius of area around map center used for calculation | 100 m |
 | Max point distance (m) | Points farther apart won't be connected | 3 m |
-| Grid resolution (m) | Grid precision — smaller = more detailed | 1 m |
+| Grid resolution (m) | Grid precision — smaller = more detailed, slower | 1 m |
 | Opacity (%) | Heatmap transparency over map layer | 100 % |
 
-### 8.3 Generation and Management
+> ℹ️ **Region of Interest (ROI):** The heatmap is always generated from the area around the **current map center**. Before generating, move the map so the center is at your area of interest. The radius determines how many meters around it are included in the calculation.
 
-- **⚡ GENERATE** — generates heatmap from selected tracks
-- **➕ ADD TO EXISTING** — merges new track data with existing heatmap (takes maximum per cell)
-- **👁 SHOW/HIDE** — toggles visibility
-- **🗑 DELETE** — removes heatmap from memory
+### 9.4 Generating
 
-### 8.4 Export
+1. In TRACK panel check the tracks to use as source data.
+2. Move map to area of interest (map center = calculation center).
+3. Set parameters in HEAT panel.
+4. Tap **⚡ GENERATE**.
 
-- **💾 EXPORT CSV** — lat/lon/cps grid for GIS tools (QGIS, Python)
-- **🖼 EXPORT PNG** — 1024×1024 px with OSM background
+### 9.5 Adding Data to Existing Heatmap
 
-> ⚠️ PNG export requires active internet connection to download OSM tiles.
+**➕ ADD TO EXISTING** merges new track data with the current heatmap. Takes maximum value per grid cell. Allows gradual expansion without regenerating everything.
+
+### 9.6 Visibility and Deletion
+
+- **👁️ SHOW/HIDE** — toggles visibility without losing data
+- **🗑️ DELETE** — removes current heatmap from memory (source CSV data remain)
+
+Saved heatmaps are available in the **BODY tab → HEATMAPS section**.
+
+### 9.7 PNG Export
+
+**🖼️ EXPORT PNG** saves heatmap as 1024×1024 px image with OSM map background.
+
+> ⚠️ PNG export requires active internet connection to download map tiles.
 
 ---
 
-## 9. CurieFinder HW Device
+## 10. CurieFinder HW Device
 
-Portable dosimeter with PMT and crystalline scintillator. Communicates via BT Classic SPP at 4× per second.
+Portable dosimeter with PMT and crystalline scintillator. BT Classic SPP, 4× per second.
 
 - **Power on:** short press of power button
-- **Power off:** hold power button for 3 seconds
-- **Charging:** USB-C (red LED = charging, green = full, ~2–3 hours)
-- **Pairing:** see [[chapter 2.4](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#24-pairing-devices-in-android)](#24-pairing-devices-in-android)
+- **Power off:** hold power button 3 seconds
+- **Charging:** USB-C (red = charging, green = full, ~2–3 hours)
+- **Pairing:** see chapter 2.4
 
 ---
 
-## 10. CurieBT Module — External BT Adapter
+## 11. CurieBT Module — External BT Adapter
 
-Firmware for ESP32 that adds Bluetooth connectivity to any existing Geiger-Mueller instrument.
+Firmware for ESP32 adding Bluetooth to any existing Geiger-Mueller instrument.
 
-### 10.1 Supported Boards
+### 11.1 Supported Boards
 
-> 🔴 CurieBT firmware uses BT Classic SPP. Supported **only on ESP32 WROOM-32 / WROVER**.
+> 🔴 BT Classic SPP supported **only on ESP32 WROOM-32 / WROVER**.
 
 | Variant | BT Classic SPP | BLE NUS |
 |---|:---:|:---:|
@@ -465,11 +510,9 @@ Firmware for ESP32 that adds Bluetooth connectivity to any existing Geiger-Muell
 | ESP32-C3 | — | ✓ |
 | ESP32-S2 | — | — |
 
-### 10.2 Hardware Connections
+### 11.2 Hardware Connections
 
-**GPIO 23 — pulse input from comparator**
-
-ESP32 GPIO is NOT 5V tolerant! Maximum voltage: **3.3 V**.
+**GPIO 23 — pulse input (max 3.3 V)**
 
 ```
 V_comp ── R1 ──┬── GPIO 23 (ESP32)
@@ -481,13 +524,13 @@ V_comp ── R1 ──┬── GPIO 23 (ESP32)
 
 `V_GPIO = V_comp × R2 / (R1 + R2)` — condition: V_GPIO < 3.3 V
 
-| R1 (kΩ) | R2 (kΩ) | V at GPIO with 5V input |
+| R1 (kΩ) | R2 (kΩ) | V at 5V input |
 |:---:|:---:|:---:|
 | 10 | 18 | 2.81 V ✓ |
 | 22 | 33 | 3.00 V ✓ |
 | 100 | 100 | 2.50 V ✓ |
 
-**GPIO 34 — battery voltage measurement**
+**GPIO 34 — battery voltage (max 3.3 V, input-only)**
 
 | Battery type | Max Vbat | R1 (kΩ) | R2 (kΩ) |
 |---|:---:|:---:|:---:|
@@ -497,14 +540,14 @@ V_comp ── R1 ──┬── GPIO 23 (ESP32)
 | 9 V block | 9.5 V | 100 | 39 |
 | 12 V | 12.6 V | 100 | 27 |
 
-### 10.3 Configuration WiFi Portal
+### 11.3 Configuration WiFi Portal
 
-After every power-on a WiFi AP runs for **60 seconds** for configuration.
+After every power-on a WiFi AP runs for **60 seconds**.
 
-1. Connect to network: `CurieBT 192.168.4.1`
+1. Connect to: `CurieBT 192.168.4.1`
 2. Open in browser: `http://192.168.4.1`
 
-**BT & WiFi section:** device name, WiFi password (min. 8 chars)
+**BT & WiFi:** device name (max 20 chars), WiFi password (min 8 chars)
 
 **GM tube section:**
 
@@ -516,63 +559,55 @@ After every power-on a WiFi AP runs for **60 seconds** for configuration.
 | SI-22G | 470 | 0.1277 |
 | J305 | 108 | 0.5556 |
 
-**Battery (VBAT) section:** enable VBAT= transmission, enter R1 and R2
+**Battery (VBAT):** enable VBAT= transmission, enter R1 and R2
 
-### 10.4 Deep Sleep
+### 11.4 Deep Sleep
 
-Module enters deep sleep after **5 minutes without BT connection**. Wake up: reset via EN/RST button or power cycle.
-
-| State | Current |
-|---|---|
-| Active (BT connected) | ~100–160 mA |
-| Active (BT not connected) | ~80–120 mA |
-| Config AP + BT | ~150–200 mA |
-| Deep sleep | < 0.01 mA |
+Module enters deep sleep after **5 minutes without BT connection**. Wake: reset EN/RST or power cycle.
 
 ---
 
-## 11. Third-Party Compatible Devices
+## 12. Third-Party Compatible Devices
 
-### 11.1 Raysid
+### 12.1 Raysid
 
-BLE dosimeter, auto-detected during BLE scan. Sends CPS and µSv/h, update rate ~4–5 s.
+BLE dosimeter, auto-detected. Sends CPS and µSv/h, update rate ~4–5 s.
 
-### 11.2 RadiaCode RC-10x
+### 12.2 RadiaCode RC-10x
 
-BLE spectrometer and dosimeter, auto-detected during BLE scan. Sends CPS and µSv/h, update rate 1 s.
+BLE spectrometer, auto-detected. Sends CPS and µSv/h, update rate 1 s.
 
-### 11.3 RadPro (FNIRSI GC-01) — USB CDC Only
+### 12.3 RadPro (FNIRSI GC-01) — USB CDC Only
 
-Requires RadPro firmware **3.1.1 or newer**. Update rate: 1× per second.
+Requires RadPro FW 3.1.1+. Update rate 1× per second. See [[chapter 3.3](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#33-radpro--usb-cdc-only)](#33-radpro--usb-cdc-only) — critical connection order.
 
-> 🔴 **Connection order:** power on RadPro first, then connect USB-C — see [[chapter 3.3](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#33-radpro--usb-cdc-only)](#33-radpro--usb-cdc-only).
-
-### 11.4 GM Factor Setup
-
-The conversion factor CPS → µSv/h is set in the CurieBT web configuration interface.
+### 12.4 GM Factor Setup
 
 `µSv/CPS = 60 / sensitivity [CPM/µSv/h]`
 
-Example: SBM-20 (108 CPM/µSv/h) → factor = 60/108 = **0.5556 µSv/CPS**
+Example: SBM-20 → 60/108 = **0.5556 µSv/CPS**
+
+Set in CurieBT configuration portal (chapter 11.3).
 
 ---
 
-## 12. Troubleshooting
+## 13. Troubleshooting
 
 | Problem | Cause | Solution |
 |---|---|---|
 | App won't connect | Device not paired | Pair in Settings → Bluetooth |
-| Device not visible in BT | Deep sleep | Reset via EN/RST button |
+| Device not visible in BT | Deep sleep | Reset EN/RST or power cycle |
 | 0.00 CPS with radiation | Wrong GPIO 23 wiring | Check wiring, verify with voltmeter |
-| Wrong VBAT value | Incorrect R1/R2 | Check R1/R2 in portal 192.168.4.1 |
+| Wrong VBAT value | Incorrect R1/R2 | Check in portal 192.168.4.1 |
 | GPS not recording | Missing permission | Enable background location |
 | Portal 192.168.4.1 not responding | 60s window expired | Reset module |
 | RadPro not recognized | Wrong connection order | Power on RadPro → then USB |
 | PNG export without map | No internet | Check connection |
+| Heatmap empty / too few points | Map center outside track area | Move map to track location, then generate |
 
 ---
 
-## 13. Technical Specifications
+## 14. Technical Specifications
 
 ### CurieFinder Application
 
