@@ -1,101 +1,25 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>📖 User Manual — CurieFinder</h1>
-<blockquote>
-<p>🇨🇿 <a href="https://github.com/ATonda/CurieFinder_app/wiki/Manual-CS">Česká verze</a> &nbsp;|&nbsp; 🏠 <a href="https://github.com/ATonda/CurieFinder_app/wiki/Home">Back to Home</a></p>
-</blockquote>
-<hr>
-<h2>Table of Contents</h2>
-<ol>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#1-curiefinder-ecosystem">CurieFinder Ecosystem</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#2-installation--first-launch">Installation &amp; First Launch</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#3-connecting-devices">Connecting Devices</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#4-main-screen">Main Screen</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#5-map--gps">Map &amp; GPS</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#6-track-panel">TRACK Panel</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#7-body-tab">BODY Tab</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#8-points-of-interest-poi">Points of Interest (POI)</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#9-heatmap">Heatmap</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#10-curiefinder-hw-device">CurieFinder HW Device</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#11-curieb%D1%82-module--external-bt-adapter">CurieBT Module — External BT Adapter</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#12-third-party-compatible-devices">Third-Party Compatible Devices</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#13-troubleshooting">Troubleshooting</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#14-technical-specifications">Technical Specifications</a></li>
-</ol>
-<hr>
-<h2>Introduction</h2>
-<p>CurieFinder is <strong>not a replacement for manufacturer apps</strong>. It is a field tool designed for <strong>localization of radiation sources</strong>, mapping areas with elevated activity, prospecting and tracing ore veins. Optimized for small-area work — meters to hundreds of meters. Not designed for long-distance track logging.</p>
-<hr>
-<h2>1. CurieFinder Ecosystem</h2>
-<h3>1.1 CurieFinder Application</h3>
-<ul>
-<li>Real-time CPS and µSv/h display</li>
-<li>Continuous graph and Exponential Moving Average (EMA)</li>
-<li>GPS track logging → CSV export</li>
-<li>Heatmap on OpenStreetMap overlay</li>
-<li>Points of Interest (POI) with icons and descriptions</li>
-<li>Import/export (CSV, PNG)</li>
-<li>Sound signalization — click or tone</li>
-<li>6 languages: CS, SK, IT, EN, PL, HU</li>
-</ul>
-<h3>1.2 CurieFinder HW Device</h3>
-<p>Portable dosimeter with photomultiplier tube (PMT) and crystalline scintillator.</p>
-<p><strong>Features:</strong></p>
-<ul>
-<li>Custom PMT connection</li>
-<li>Adjustable HV up to ~1,200 V</li>
-<li>Adjustable click volume and frequency divider</li>
-<li>Switchable sound mode: click / continuous tone</li>
-<li>On startup: 10 s automatic background measurement → sends <code>BG=</code> via Bluetooth</li>
-<li>BG continuously recalculated during operation</li>
-<li>Sends CPS only, 4× per second — µSv/h not supported</li>
-<li>Communicates via Bluetooth Classic SPP</li>
-</ul>
-<h3>1.3 CurieBT — External BT Module</h3>
-<p>Firmware for ESP32 WROOM-32 adding Bluetooth to any existing Geiger-Mueller instrument. Sends data 4× per second. See <a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#11-curieb%D1%82-module--external-bt-adapter">chapter 11</a>.</p>
-<h3>1.4 Compatible Third-Party Devices</h3>
+# 📖 User Manual — CurieFinder
 
-Device | Protocol | CPS | µSv/h | BG | Note
--- | -- | -- | -- | -- | --
-CurieFinder HW | BT Classic SPP | ✓ | — | ✓ | CPS only
-CurieBT module | BT Classic SPP | ✓ | ✓ | — | External adapter
-Raysid | BLE | ✓ | ✓ | — | Auto-detect
-RadiaCode RC-10x | BLE | ✓ | ✓ | — | Auto-detect
-RadPro (FNIRSI GC-01) | USB CDC | ✓ | ✓ | — | RadPro FW 3.1.1+
-
-
-<h3>BT Communication Format</h3>
-<pre><code>CPS=5.00 RATE=2.78              — every 250 ms
-CPS=5.00 RATE=2.78 VBAT=3800mV — every 5 s
-CPS=5.00 BG=240.00              — CurieFinder HW
-</code></pre>
-<hr>
-<blockquote>
-<p>© ATonda — Free to use with attribution &nbsp;|&nbsp; 🇨🇿 <a href="https://github.com/ATonda/CurieFinder_app/wiki/Manual-CS">Česká verze</a></p>
-</blockquote></body></html><!--EndFragment-->
-</body>
-</html># 📖 User Manual — CurieFinder
-
-> 🇨🇿 [[Česká verze](https://github.com/ATonda/CurieFinder_app/wiki/Manual-CS)](https://github.com/ATonda/CurieFinder_app/wiki/Manual-CS) &nbsp;|&nbsp; 🏠 [[Back to Home](https://github.com/ATonda/CurieFinder_app/wiki/Home)](https://github.com/ATonda/CurieFinder_app/wiki/Home)
+> 🇨🇿 [Česká verze](https://github.com/ATonda/CurieFinder_app/wiki/Manual-CS) &nbsp;|&nbsp; 🏠 [Back to Home](https://github.com/ATonda/CurieFinder_app/wiki/Home)
 
 ---
 
 ## Table of Contents
 
-1. [[CurieFinder Ecosystem](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#1-curiefinder-ecosystem)](#1-curiefinder-ecosystem)
-2. [[Installation & First Launch](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#2-installation--first-launch)](#2-installation--first-launch)
-3. [[Connecting Devices](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#3-connecting-devices)](#3-connecting-devices)
-4. [[Main Screen](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#4-main-screen)](#4-main-screen)
-5. [[Map & GPS](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#5-map--gps)](#5-map--gps)
-6. [[TRACK Panel](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#6-track-panel)](#6-track-panel)
-7. [[BODY Tab](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#7-body-tab)](#7-body-tab)
-8. [[Points of Interest (POI)](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#8-points-of-interest-poi)](#8-points-of-interest-poi)
-9. [[Heatmap](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#9-heatmap)](#9-heatmap)
-10. [[CurieFinder HW Device](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#10-curiefinder-hw-device)](#10-curiefinder-hw-device)
-11. [[CurieBT Module — External BT Adapter](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#11-curieb%D1%82-module--external-bt-adapter)](#11-curiebт-module--external-bt-adapter)
-12. [[Third-Party Compatible Devices](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#12-third-party-compatible-devices)](#12-third-party-compatible-devices)
-13. [[Troubleshooting](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#13-troubleshooting)](#13-troubleshooting)
-14. [[Technical Specifications](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#14-technical-specifications)](#14-technical-specifications)
+1. [CurieFinder Ecosystem](#1-curiefinder-ecosystem)
+2. [Installation & First Launch](#2-installation--first-launch)
+3. [Connecting Devices](#3-connecting-devices)
+4. [Main Screen](#4-main-screen)
+5. [Map & GPS](#5-map--gps)
+6. [TRACK Panel](#6-track-panel)
+7. [BODY Tab](#7-body-tab)
+8. [Points of Interest (POI)](#8-points-of-interest-poi)
+9. [Heatmap](#9-heatmap)
+10. [CurieFinder HW Device](#10-curiefinder-hw-device)
+11. [CurieBT Module — External BT Adapter](#11-curiebт-module--external-bt-adapter)
+12. [Third-Party Compatible Devices](#12-third-party-compatible-devices)
+13. [Troubleshooting](#13-troubleshooting)
+14. [Technical Specifications](#14-technical-specifications)
 
 ---
 
@@ -134,7 +58,7 @@ Portable dosimeter with photomultiplier tube (PMT) and crystalline scintillator.
 
 ### 1.3 CurieBT — External BT Module
 
-Firmware for ESP32 WROOM-32 adding Bluetooth to any existing Geiger-Mueller instrument. Sends data 4× per second. See [[chapter 11](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#11-curieb%D1%82-module--external-bt-adapter)](#11-curiebт-module--external-bt-adapter).
+Firmware for ESP32 WROOM-32 adding Bluetooth to any existing Geiger-Mueller instrument. Sends data 4× per second. See [chapter 11](#11-curiebт-module--external-bt-adapter).
 
 ### 1.4 Compatible Third-Party Devices
 
@@ -408,7 +332,7 @@ Long press → rename.
 
 ### 7.2 BODY (POI) Section
 
-Manages points of interest. See [[chapter 8](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#8-points-of-interest-poi)](#8-points-of-interest-poi).
+Manages points of interest. See [chapter 8](#8-points-of-interest-poi).
 
 ---
 
@@ -579,7 +503,7 @@ BLE spectrometer, auto-detected. Sends CPS and µSv/h, update rate 1 s.
 
 ### 12.3 RadPro (FNIRSI GC-01) — USB CDC Only
 
-Requires RadPro FW 3.1.1+. Update rate 1× per second. See [[chapter 3.3](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#33-radpro--usb-cdc-only)](#33-radpro--usb-cdc-only) — critical connection order.
+Requires RadPro FW 3.1.1+. Update rate 1× per second. See [chapter 3.3](#33-radpro--usb-cdc-only) — critical connection order.
 
 ### 12.4 GM Factor Setup
 
@@ -644,4 +568,4 @@ CPS=5.00 BG=240.00              — CurieFinder HW
 
 ---
 
-> © ATonda — Free to use with attribution &nbsp;|&nbsp; 🇨🇿 [[Česká verze](https://github.com/ATonda/CurieFinder_app/wiki/Manual-CS)](https://github.com/ATonda/CurieFinder_app/wiki/Manual-CS)
+> © ATonda — Free to use with attribution &nbsp;|&nbsp; 🇨🇿 [Česká verze](https://github.com/ATonda/CurieFinder_app/wiki/Manual-CS)
