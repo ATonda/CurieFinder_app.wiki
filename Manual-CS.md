@@ -1,103 +1,25 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>📖 Uživatelský manuál — CurieFinder</h1>
-<blockquote>
-<p>🇬🇧 <a href="https://github.com/ATonda/CurieFinder_app/wiki/Manual-EN">English version</a> &nbsp;|&nbsp; 🏠 <a href="https://github.com/ATonda/CurieFinder_app/wiki/Home">Zpět na Home</a></p>
-</blockquote>
-<hr>
-<h2>Obsah</h2>
-<ol>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#1-ekosyst%C3%A9m-curiefinder">Ekosystém CurieFinder</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#2-instalace-a-prvn%C3%AD-spu%C5%A1t%C4%9Bn%C3%AD">Instalace a první spuštění</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#3-p%C5%99ipojen%C3%AD-za%C5%99%C3%ADzen%C3%AD">Připojení zařízení</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#4-hlavn%C3%AD-obrazovka">Hlavní obrazovka</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#5-mapa-a-gps">Mapa a GPS</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#6-panel-trasa">Panel TRASA</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#7-z%C3%A1lo%C5%BEka-body">Záložka BODY</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#8-body-z%C3%A1jmu-poi">Body zájmu (POI)</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#9-heatmapa">Heatmapa</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#10-curiefinder-hw-za%C5%99%C3%ADzen%C3%AD">CurieFinder HW zařízení</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#11-curieb%D1%82-modul--extern%C3%AD-bt-adapt%C3%A9r">CurieBT modul — externí BT adaptér</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#12-kompatibiln%C3%AD-za%C5%99%C3%ADzen%C3%AD-t%C5%99et%C3%ADch-stran">Kompatibilní zařízení třetích stran</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#13-%C5%99e%C5%A1en%C3%AD-probl%C3%A9m%C5%AF">Řešení problémů</a></li>
-<li><a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#14-technick%C3%A9-parametry">Technické parametry</a></li>
-</ol>
-<hr>
-<h2>Úvod</h2>
-<p>CurieFinder <strong>není náhrada originálních aplikací výrobců dozimetrů</strong>. Je to nástroj určený především pro terénní práci — lokalizaci zdrojů ionizujícího záření, mapování ploch se zvýšenou aktivitou, prospekci a vyhledávání rudných žil a jejich směru. Aplikace je optimalizována pro práci na malém území — typicky v řádech metrů až stovek metrů — kde GPS záznam slouží ke korelaci naměřených hodnot s konkrétními místy v terénu. Není určena pro tvorbu tras na velké vzdálenosti.</p>
-<hr>
-<h2>1. Ekosystém CurieFinder</h2>
-<p>CurieFinder je otevřený ekosystém pro měření ionizujícího záření. Skládá se z Android aplikace, vlastních hardwarových zařízení a podpory kompatibilních přístrojů třetích stran.</p>
-<h3>1.1 Aplikace CurieFinder</h3>
-<ul>
-<li>Zobrazení CPS (impulzů za sekundu) a µSv/h</li>
-<li>Průběžný graf a exponenciální klouzavý průměr (EMA)</li>
-<li>GPS logování trasy s hodnotami záření → CSV</li>
-<li>Heatmapa záření na mapovém podkladu OpenStreetMap</li>
-<li>Body zájmu (POI) s ikonami a popisem</li>
-<li>Import a export dat (CSV, PNG)</li>
-<li>Zvuková signalizace — klik nebo tón</li>
-<li>6 jazyků: CS, SK, IT, EN, PL, HU</li>
-</ul>
-<h3>1.2 CurieFinder HW zařízení</h3>
-<p>Vlastní přenosný dozimetr s fotonásobičem (PMT) a krystalickým scintilátorem.</p>
-<p><strong>Vlastnosti:</strong></p>
-<ul>
-<li>Připojení vlastního PMT</li>
-<li>Nastavitelné vysoké napětí (HV) do cca 1 200 V</li>
-<li>Nastavitelná hlasitost zvukové odezvy</li>
-<li>Plynulá dělička četnosti cvakání</li>
-<li>Přepínání zvukové odezvy: cvakání / plynulý tón</li>
-<li>Při startu automaticky změří 10 s pozadí → odesílá <code>BG=</code> přes Bluetooth</li>
-<li>Pozadí (BG) se průběžně dopočítává</li>
-<li>Odesílá pouze CPS, 4× za sekundu — µSv/h nepodporuje</li>
-<li>Komunikace přes Bluetooth Classic SPP</li>
-</ul>
-<h3>1.3 CurieBT — externí BT modul</h3>
-<p>Firmware pro ESP32 WROOM-32 přidávající Bluetooth konektivitu do libovolného přístroje s GM detektorem. Odesílá data 4× za sekundu. Viz <a href="https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#11-curieb%D1%82-modul--extern%C3%AD-bt-adapt%C3%A9r">kapitola 11</a>.</p>
-<h3>1.4 Kompatibilní zařízení třetích stran</h3>
+# 📖 Uživatelský manuál — CurieFinder
 
-Zařízení | Protokol | CPS | µSv/h | BG | Poznámka
--- | -- | -- | -- | -- | --
-CurieFinder HW | BT Classic SPP | ✓ | — | ✓ | Pouze CPS
-CurieBT modul | BT Classic SPP | ✓ | ✓ | — | Ext. adaptér
-Raysid | BLE | ✓ | ✓ | — | Auto-detect
-RadiaCode RC-10x | BLE | ✓ | ✓ | — | Auto-detect
-RadPro (FNIRSI GC-01) | USB CDC | ✓ | ✓ | — | RadPro FW 3.1.1+
-
-
-<h3>Formát BT komunikace</h3>
-<pre><code>CPS=5.00 RATE=2.78              — každých 250 ms
-CPS=5.00 RATE=2.78 VBAT=3800mV — každých 5 s
-CPS=5.00 BG=240.00              — CurieFinder HW
-</code></pre>
-<hr>
-<blockquote>
-<p>© ATonda — Free to use with attribution &nbsp;|&nbsp; 🇬🇧 <a href="https://github.com/ATonda/CurieFinder_app/wiki/Manual-EN">English version</a></p>
-</blockquote></body></html><!--EndFragment-->
-</body>
-</html># 📖 Uživatelský manuál — CurieFinder
-
-> 🇬🇧 [[English version](https://github.com/ATonda/CurieFinder_app/wiki/Manual-EN)](https://github.com/ATonda/CurieFinder_app/wiki/Manual-EN) &nbsp;|&nbsp; 🏠 [[Zpět na Home](https://github.com/ATonda/CurieFinder_app/wiki/Home)](https://github.com/ATonda/CurieFinder_app/wiki/Home)
+> 🇬🇧 [English version](https://github.com/ATonda/CurieFinder_app/wiki/Manual-EN) &nbsp;|&nbsp; 🏠 [Zpět na Home](https://github.com/ATonda/CurieFinder_app/wiki/Home)
 
 ---
 
 ## Obsah
 
-1. [[Ekosystém CurieFinder](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#1-ekosyst%C3%A9m-curiefinder)](#1-ekosystém-curiefinder)
-2. [[Instalace a první spuštění](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#2-instalace-a-prvn%C3%AD-spu%C5%A1t%C4%9Bn%C3%AD)](#2-instalace-a-první-spuštění)
-3. [[Připojení zařízení](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#3-p%C5%99ipojen%C3%AD-za%C5%99%C3%ADzen%C3%AD)](#3-připojení-zařízení)
-4. [[Hlavní obrazovka](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#4-hlavn%C3%AD-obrazovka)](#4-hlavní-obrazovka)
-5. [[Mapa a GPS](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#5-mapa-a-gps)](#5-mapa-a-gps)
-6. [[Panel TRASA](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#6-panel-trasa)](#6-panel-trasa)
-7. [[Záložka BODY](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#7-z%C3%A1lo%C5%BEka-body)](#7-záložka-body)
-8. [[Body zájmu (POI)](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#8-body-z%C3%A1jmu-poi)](#8-body-zájmu-poi)
-9. [[Heatmapa](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#9-heatmapa)](#9-heatmapa)
-10. [[CurieFinder HW zařízení](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#10-curiefinder-hw-za%C5%99%C3%ADzen%C3%AD)](#10-curiefinder-hw-zařízení)
-11. [[CurieBT modul — externí BT adaptér](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#11-curieb%D1%82-modul--extern%C3%AD-bt-adapt%C3%A9r)](#11-curiebт-modul--externí-bt-adaptér)
-12. [[Kompatibilní zařízení třetích stran](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#12-kompatibiln%C3%AD-za%C5%99%C3%ADzen%C3%AD-t%C5%99et%C3%ADch-stran)](#12-kompatibilní-zařízení-třetích-stran)
-13. [[Řešení problémů](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#13-%C5%99e%C5%A1en%C3%AD-probl%C3%A9m%C5%AF)](#13-řešení-problémů)
-14. [[Technické parametry](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#14-technick%C3%A9-parametry)](#14-technické-parametry)
+1. [Ekosystém CurieFinder](#1-ekosystém-curiefinder)
+2. [Instalace a první spuštění](#2-instalace-a-první-spuštění)
+3. [Připojení zařízení](#3-připojení-zařízení)
+4. [Hlavní obrazovka](#4-hlavní-obrazovka)
+5. [Mapa a GPS](#5-mapa-a-gps)
+6. [Panel TRASA](#6-panel-trasa)
+7. [Záložka BODY](#7-záložka-body)
+8. [Body zájmu (POI)](#8-body-zájmu-poi)
+9. [Heatmapa](#9-heatmapa)
+10. [CurieFinder HW zařízení](#10-curiefinder-hw-zařízení)
+11. [CurieBT modul — externí BT adaptér](#11-curiebт-modul--externí-bt-adaptér)
+12. [Kompatibilní zařízení třetích stran](#12-kompatibilní-zařízení-třetích-stran)
+13. [Řešení problémů](#13-řešení-problémů)
+14. [Technické parametry](#14-technické-parametry)
 
 ---
 
@@ -139,7 +61,7 @@ Vlastní přenosný dozimetr s fotonásobičem (PMT) a krystalickým scintiláto
 
 ### 1.3 CurieBT — externí BT modul
 
-Firmware pro ESP32 WROOM-32 přidávající Bluetooth konektivitu do libovolného přístroje s GM detektorem. Odesílá data 4× za sekundu. Viz [[kapitola 11](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#11-curieb%D1%82-modul--extern%C3%AD-bt-adapt%C3%A9r)](#11-curiebт-modul--externí-bt-adaptér).
+Firmware pro ESP32 WROOM-32 přidávající Bluetooth konektivitu do libovolného přístroje s GM detektorem. Odesílá data 4× za sekundu. Viz [kapitola 11](#11-curiebт-modul--externí-bt-adaptér).
 
 ### 1.4 Kompatibilní zařízení třetích stran
 
@@ -414,7 +336,7 @@ Dlouhý stisk otevře přejmenování.
 
 ### 7.2 Sekce BODY (POI)
 
-Správa bodů zájmu. Viz [[kapitola 8](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#8-body-z%C3%A1jmu-poi)](#8-body-zájmu-poi).
+Správa bodů zájmu. Viz [kapitola 8](#8-body-zájmu-poi).
 
 ---
 
@@ -585,7 +507,7 @@ BLE spektrometr, automaticky rozpoznán. Odesílá CPS i µSv/h, frekvence 1 s.
 
 ### 12.3 RadPro (FNIRSI GC-01) — pouze USB CDC
 
-Vyžaduje RadPro FW 3.1.1+. Frekvence 1× za sekundu. Viz [[kapitola 3.3](https://claude.ai/chat/1314c469-ed48-4368-b2c8-0eac31989763#33-radpro--pouze-usb-cdc)](#33-radpro--pouze-usb-cdc) — důležité pořadí připojení.
+Vyžaduje RadPro FW 3.1.1+. Frekvence 1× za sekundu. Viz [kapitola 3.3](#33-radpro--pouze-usb-cdc) — důležité pořadí připojení.
 
 ### 12.4 Nastavení GM faktoru
 
@@ -650,4 +572,4 @@ CPS=5.00 BG=240.00              — CurieFinder HW
 
 ---
 
-> © ATonda — Free to use with attribution &nbsp;|&nbsp; 🇬🇧 [[English version](https://github.com/ATonda/CurieFinder_app/wiki/Manual-EN)](https://github.com/ATonda/CurieFinder_app/wiki/Manual-EN)
+> © ATonda — Free to use with attribution &nbsp;|&nbsp; 🇬🇧 [English version](https://github.com/ATonda/CurieFinder_app/wiki/Manual-EN)
